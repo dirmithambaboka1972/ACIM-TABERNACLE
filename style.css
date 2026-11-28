@@ -1,10 +1,5 @@
-body{
-    background-image:  linear-gradient(rgba(0,0,0,5), rgba(0,0,0,5)), url(ressources/1761659087903.jpg);
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-    background-repeat: no-repeat;
-}
+
+  
 header{
     background : #1f3a5f;
     color: white;
@@ -19,7 +14,7 @@ nav a{
 main{
     max-width:  900px;
     margin: 0 auto;
-    padding: 24px 5%;
+    padding: 24px 5%
 }
 footer{
     background:#acdfee;
