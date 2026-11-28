@@ -1,0 +1,100 @@
+body{
+    background-image:  linear-gradient(rgba(0,0,0,5), rgba(0,0,0,5)), url(ressources/1761659087903.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+header{
+    background : #1f3a5f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+main{
+    max-width:  900px;
+    margin: 0 auto;
+    padding: 24px 5%;
+}
+footer{
+    background:#acdfee;
+    text-align: center; padding:20px;
+    padding: 10px 15px;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+.niveau{
+    background: #eef2f7;
+    color: #1a1a1a;
+    border-left: 5px; solid 
+    padding: 20px 28px;
+    margin:0 ;
+    border-radius: 12px;
+    }
+    .niveau:nth-of-type(2){ margin-left:20px;}
+    .niveau:nth-of-type(3){ margin-left:40px;}
+    .departements {
+        display: flex;
+        flex: 1 1 200px;
+        background: #f2f2f2;
+        padding: 10px 15px;
+        border-radius: 8px;
+    }
+    .ministre{
+        display: block;
+        padding: 10px 15px;
+        background: #f2f2f2;
+    }
+    img{
+        width: 10%; height: 20%;
+    }
+    .hero{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 32px;
+        background: #1f3a5f;
+        color: white;
+        padding: 40px 5%;
+    }
+    .hero-texte{ flex: 1 1 320px;}
+.hero img{flex: 1 1 320px;}
+.surtitre{ color: #1f3a5f; text-transform: uppercase; letter-spacing: 2px;}
+.buton{
+    display: inline-block;
+    background: #e3c27a;
+    color: #1f3a5f;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 8px 8px 0 0;
+}
+.buton.contour{
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+.text{
+color: white; 
+}
+
+.bouton{
+    color: white;
+}
+.niveau h3{
+    color: #1f3a5f;
+    margin-top: 0s;
+}
+
+
+
+
+    
+
+
+
